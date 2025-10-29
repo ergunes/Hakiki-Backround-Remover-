@@ -1,0 +1,5 @@
+{
+  "name": "AI Background Remover",
+  "description": "An application that uses the Gemini API to remove the background from an uploaded photo. Users can provide a simple text prompt to guide the removal process or use the default to remove the main background.",
+  "requestFramePermissions": []
+}
